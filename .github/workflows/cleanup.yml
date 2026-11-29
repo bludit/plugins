@@ -1,0 +1,42 @@
+# Delete the branch of a pull request closed without merging.
+#
+# GitHub deletes the branch of a merged pull request on its own, the
+# repository setting "Automatically delete head branches" does that. It does
+# nothing for a pull request closed without merging, this covers that case.
+#
+# Only branches of this repository are deleted, a pull request from a fork
+# keeps its branch, it belongs to the author. Nothing from the pull request is
+# checked out or run.
+
+name: Clean up
+
+on:
+  pull_request_target:
+    types:
+      - closed
+
+permissions:
+  contents: write
+
+jobs:
+  delete-branch:
+    name: Delete the branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    if: >-
+      github.event.pull_request.merged == false &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.event.pull_request.head.ref != 'main' &&
+      github.event.pull_request.head.ref != 'index'
+
+    steps:
+      - name: Delete the branch
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            const ref = 'heads/' + context.payload.pull_request.head.ref;
+            await github.rest.git.deleteRef({ owner, repo, ref }).catch(error => {
+              // Already deleted by hand
+              if (error.status !== 422 && error.status !== 404) throw error;
+            });
