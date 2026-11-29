@@ -3,6 +3,11 @@
 # index.json is the file Bludit downloads. It is generated, never edited by
 # hand: every asset is fetched and its sha256 recorded, so the checksum in the
 # index always describes the bytes that were actually reviewed.
+#
+# It lives alone on the `index` branch, not on main, so authors browsing or
+# forking main only ever see the submissions. Bludit downloads it from
+#
+#     https://raw.githubusercontent.com/bludit/plugins/index/index.json
 
 name: Build index
 
@@ -13,6 +18,7 @@ on:
     paths:
       - 'plugins/**'
       - '.github/scripts/build_index.py'
+      - '.github/workflows/build.yml'
   workflow_dispatch:
 
 permissions:
@@ -29,7 +35,20 @@ jobs:
     timeout-minutes: 15
 
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout main
+        uses: actions/checkout@v4
+
+      - name: Checkout the index branch
+        run: |
+          git fetch --depth=1 origin index || true
+          if git rev-parse --verify --quiet origin/index >/dev/null; then
+            git worktree add published origin/index
+          else
+            # First run, the branch holds nothing but index.json
+            git worktree add --detach published
+            git -C published checkout --orphan index-new
+            git -C published rm -rfq .
+          fi
 
       - uses: actions/setup-python@v5
         with:
@@ -38,10 +57,13 @@ jobs:
       - name: Install jsonschema
         run: python -m pip install --quiet jsonschema
 
+      # Written over the published copy, so the generated timestamp only
+      # moves when the content actually changed
       - name: Rebuild the index
-        run: python3 .github/scripts/build_index.py --output index.json
+        run: python3 .github/scripts/build_index.py --output published/index.json
 
-      - name: Commit the index when it changed
+      - name: Publish the index when it changed
+        working-directory: published
         run: |
           git config user.name  'github-actions[bot]'
           git config user.email 'github-actions[bot]@users.noreply.github.com'
@@ -54,5 +76,5 @@ jobs:
             exit 0
           fi
 
-          git commit -m 'chore: rebuild index.json [skip ci]'
-          git push
+          git commit -m "chore: rebuild index.json from ${GITHUB_SHA::7}"
+          git push origin HEAD:refs/heads/index
