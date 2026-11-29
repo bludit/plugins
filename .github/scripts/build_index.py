@@ -5,7 +5,7 @@ Every submission is re-validated, its asset downloaded, and the sha256 and the
 size recorded. The output is deterministic: same submissions, same bytes, so a
 rebuild with nothing to change produces an empty diff.
 
-    python3 scripts/build_index.py --output index.json
+    python3 .github/scripts/build_index.py --output build/index.json
 
 Exit status is 1 when a submission fails to build.
 """
@@ -103,7 +103,7 @@ def build(fail_fast=False):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--output", default=os.path.join(ROOT, "index.json"))
+    parser.add_argument("--output", default=os.path.join(ROOT, "build", "index.json"))
     parser.add_argument("--keep-generated", action="store_true",
                         help="keep the previous generated timestamp when nothing else changed")
     args = parser.parse_args()
@@ -143,6 +143,7 @@ def main():
         "plugins": entries,
     }
 
+    os.makedirs(os.path.dirname(os.path.abspath(args.output)), exist_ok=True)
     with open(args.output, "w") as fh:
         json.dump(index, fh, indent=2)
         fh.write("\n")

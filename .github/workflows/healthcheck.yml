@@ -26,6 +26,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # The index is published alone on the index branch, see build.yml
+      - name: Fetch the published index
+        run: |
+          git fetch --depth=1 origin index
+          git show origin/index:index.json > index.json
+
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
