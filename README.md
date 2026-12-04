@@ -2,7 +2,7 @@
 
 The database of plugins that Bludit v4 installs from.
 
-Bludit downloads one generated file, [`index.json`](https://github.com/bludit/plugins/blob/index/index.json) from the `index` branch, and shows the plugins in:
+Bludit downloads one generated and signed file, [`index.signed.json`](https://github.com/bludit/plugins/blob/index/index.signed.json) from the `index` branch ([`index.json`](https://github.com/bludit/plugins/blob/index/index.json) is the same content, readable), and shows the plugins in:
 - `Admin panel → Plugins → Add a plugin`.
 
 This repository holds `metadata only`. The code of each plugin stays in the repository of its author.
