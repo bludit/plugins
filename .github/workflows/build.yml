@@ -1,13 +1,17 @@
 # Rebuild index.json when a submission is merged into main.
 #
-# index.json is the file Bludit downloads. It is generated, never edited by
-# hand: every asset is fetched and its sha256 recorded, so the checksum in the
-# index always describes the bytes that were actually reviewed.
+# index.json is generated, never edited by hand: every asset is fetched and
+# its sha256 recorded, so the checksum in the index always describes the bytes
+# that were actually reviewed. It is then signed into index.signed.json, the
+# file Bludit downloads, Bludit refuses an index without a valid signature.
 #
-# It lives alone on the `index` branch, not on main, so authors browsing or
-# forking main only ever see the submissions. Bludit downloads it from
+# Both live alone on the `index` branch, not on main, so authors browsing or
+# forking main only ever see the submissions. Bludit downloads
 #
-#     https://raw.githubusercontent.com/bludit/plugins/index/index.json
+#     https://raw.githubusercontent.com/bludit/plugins/index/index.signed.json
+#
+# The secret key is INDEX_SIGNING_KEY in the `index-signing` environment, only
+# main can use it and a maintainer approves every run.
 
 name: Build index
 
@@ -18,6 +22,7 @@ on:
     paths:
       - 'plugins/**'
       - '.github/scripts/build_index.py'
+      - '.github/scripts/sign_index.py'
       - '.github/workflows/build.yml'
   workflow_dispatch:
 
@@ -33,6 +38,7 @@ jobs:
     name: Rebuild index.json
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    environment: index-signing
 
     steps:
       - name: Checkout main
@@ -62,6 +68,11 @@ jobs:
       - name: Rebuild the index
         run: python3 .github/scripts/build_index.py --output published/index.json
 
+      - name: Sign the index
+        env:
+          INDEX_SIGNING_KEY: ${{ secrets.INDEX_SIGNING_KEY }}
+        run: python3 .github/scripts/sign_index.py published/index.json published/index.signed.json
+
       - name: Publish the index when it changed
         working-directory: published
         run: |
@@ -70,8 +81,8 @@ jobs:
 
           # Staged first, git diff on its own ignores an untracked file and the
           # very first index would never be committed
-          git add index.json
-          if git diff --cached --quiet -- index.json; then
+          git add index.json index.signed.json
+          if git diff --cached --quiet; then
             echo "index.json is already up to date."
             exit 0
           fi
