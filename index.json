@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-07T12:01:35Z",
+  "generated": "2026-12-07T12:42:16Z",
   "plugins": [
     {
       "id": "jodit",
@@ -43,6 +43,28 @@
       ],
       "sha256": "108f79b475a87c3ad767d1a24111241b3de633ae8fac038a525b31a098973b6a",
       "size": 242921
+    },
+    {
+      "id": "tuieditor",
+      "name": "TOAST UI Editor",
+      "description": {
+        "en": "Markdown editor with a live WYSIWYG preview. Content is saved as Markdown, so keep the site's Markdown parser enabled.",
+        "ru": "Markdown-\u0440\u0435\u0434\u0430\u043a\u0442\u043e\u0440 \u0441 \u0432\u043e\u0437\u043c\u043e\u0436\u043d\u043e\u0441\u0442\u044c\u044e \u043f\u0440\u043e\u0441\u043c\u043e\u0442\u0440\u0430 \u0441\u043e\u0434\u0435\u0440\u0436\u0438\u043c\u043e\u0433\u043e \u0432 \u0440\u0435\u0430\u043b\u044c\u043d\u043e\u043c \u0432\u0440\u0435\u043c\u0435\u043d\u0438 \u0432 \u0444\u043e\u0440\u043c\u0430\u0442\u0435 WYSIWYG. \u0421\u043e\u0434\u0435\u0440\u0436\u0438\u043c\u043e\u0435 \u0441\u043e\u0445\u0440\u0430\u043d\u044f\u0435\u0442\u0441\u044f \u043a\u0430\u043a Markdown, \u043f\u043e\u044d\u0442\u043e\u043c\u0443 \u043d\u0435 \u043e\u0442\u043a\u043b\u044e\u0447\u0430\u0439\u0442\u0435 \u0430\u043d\u0430\u043b\u0438\u0437\u0430\u0442\u043e\u0440 Markdown \u043d\u0430 \u0441\u0430\u0439\u0442\u0435."
+      },
+      "author": "NHN TOAST UI",
+      "website": "https://ui.toast.com/tui-editor/",
+      "license": "MIT",
+      "compatible": "4.0",
+      "version": "2.5.4",
+      "download": "https://github.com/bludit-extensions/plugin-tuieditor/releases/download/v2.5.4/tuieditor.zip",
+      "type": "editor",
+      "tags": [
+        "editor",
+        "markdown",
+        "wysiwyg"
+      ],
+      "sha256": "d9877ef5ea059d185aec4c86b33975b1da912cf3a5efa14f9c602160422dd861",
+      "size": 234424
     }
   ]
 }
