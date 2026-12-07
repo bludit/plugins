@@ -13,7 +13,8 @@
 # Signed with Ed25519 and ECDSA P-256, Bludit verifies with sodium or openssl,
 # whichever the host has. The secret keys are INDEX_SIGNING_KEY and
 # INDEX_SIGNING_KEY_ECDSA in the `index-signing` environment, only main can
-# use them and a maintainer approves every run.
+# use them. Merging a pull request into main is the approval, the index is
+# rebuilt, signed and published right after.
 
 name: Build index
 
