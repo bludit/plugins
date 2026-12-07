@@ -7,11 +7,14 @@
 # Only branches of this repository are deleted, a pull request from a fork
 # keeps its branch, it belongs to the author. Nothing from the pull request is
 # checked out or run.
+#
+# pull_request is enough, the token can write when the branch is in this
+# repository, the only case handled. pull_request_target failed to start.
 
 name: Clean up
 
 on:
-  pull_request_target:
+  pull_request:
     types:
       - closed
 
