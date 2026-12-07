@@ -1,0 +1,18 @@
+{
+  "name": "Disqus",
+  "description": {
+    "en": "Disqus is a comment hosting service for web sites. It's necessary to be registered on Disqus to use this service.",
+    "es": "Disqus es un servicio de comentarios online. Es necesario registrarse en Disqus antes de utilizar este plugin.",
+    "ru": "Disqus это сервис комментариев для сайтов и блогов. Необходимо зарегистрироваться на Disqus.com перед тем как использовать этот плагин."
+  },
+  "author": "Bludit",
+  "website": "https://github.com/bludit-extensions/plugin-disqus",
+  "license": "MIT",
+  "compatible": "4.0",
+  "version": "4.0.0",
+  "download": "https://github.com/bludit-extensions/plugin-disqus/releases/download/v4.0.0/disqus.zip",
+  "type": "",
+  "tags": [
+    "comments"
+  ]
+}
