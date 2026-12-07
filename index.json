@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-07T12:42:50Z",
+  "generated": "2026-12-07T12:43:20Z",
   "plugins": [
     {
       "id": "disqus",
@@ -43,6 +43,29 @@
       ],
       "sha256": "478bcd8b25ea1e1f600204826306ad4abb0f6337740beb72863fc7548fa9f2d6",
       "size": 266944
+    },
+    {
+      "id": "remote-content",
+      "name": "Remote Content",
+      "description": {
+        "en": "This plugin provides an easy way to have the content of your site on Github or similar and in turn is synchronized with your Bludit.",
+        "es": "Este plugin provee una forma facil de tener el contenido de tu sitio en Github o similar y a su vez esta sincronizado con tu Bludit.",
+        "ru": "\u042d\u0442\u043e\u0442 \u043f\u043b\u0430\u0433\u0438\u043d \u043e\u0431\u0435\u0441\u043f\u0435\u0447\u0438\u0432\u0430\u0435\u0442 \u043f\u0440\u043e\u0441\u0442\u043e\u0439 \u0441\u043f\u043e\u0441\u043e\u0431 \u0441\u0438\u043d\u0445\u0440\u043e\u043d\u0438\u0437\u0430\u0446\u0438\u0438 \u0432\u0430\u0448\u0435\u0433\u043e \u0441\u0430\u0439\u0442\u0430 \u0438 Github \u0438\u043b\u0438 \u0430\u043d\u0430\u043b\u043e\u0433\u0438\u0447\u043d\u043e\u0439 \u043f\u043b\u0430\u0442\u0444\u043e\u0440\u043c\u044b."
+      },
+      "author": "Bludit",
+      "website": "https://github.com/bludit-extensions/plugin-remote-content",
+      "license": "MIT",
+      "compatible": "4.0",
+      "version": "4.0.0",
+      "download": "https://github.com/bludit-extensions/plugin-remote-content/releases/download/v4.0.0/remote-content.zip",
+      "type": "",
+      "tags": [
+        "content",
+        "github",
+        "sync"
+      ],
+      "sha256": "347c46edad8dd8a58e59e26f1e1c8e8df375d113de5c6febf95d041022235c26",
+      "size": 7827
     },
     {
       "id": "suneditor",
