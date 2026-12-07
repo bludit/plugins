@@ -54,7 +54,7 @@ def main():
 
     payload = {
         "_comment": "Names already used by Bludit core. A plugin in the directory must not collide "
-                    "with any of these. Regenerate with scripts/refresh_reserved.py against a Bludit checkout.",
+                    "with any of these. Regenerate with .github/scripts/refresh_reserved.py against a Bludit checkout.",
         "bluditVersion": version,
         "bundledPluginIds": ids,
         "reservedClassNames": sorted(reserved),
