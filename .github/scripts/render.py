@@ -18,21 +18,40 @@ TITLES = {
 
 
 def escape(text):
-    """Neutralize anything in a finding that could break out of the comment."""
+    """Neutralize anything in a finding that could break out of the comment.
+
+    A comment is never allowed to close the marker or open raw HTML, so < and >
+    become entities. Inside a code span GitHub shows an entity as it is, the
+    reader would see &lt;?php, and there it is not needed, a code span never
+    renders HTML. So the text between backticks is left as it is, but only
+    when the backticks pair up plainly, one by one. Anything else, an odd
+    count, a double backtick or an escaped one, is escaped everywhere.
+    """
     if text is None:
         return ""
     text = str(text).replace("\r", " ").replace("\n", " ")
-    # A comment is never allowed to close the marker or open raw HTML
-    text = text.replace("<", "&lt;").replace(">", "&gt;")
-    return text.strip()
+    parts = text.split("`")
+    plain = (len(parts) % 2 == 1) and ("``" not in text) and ("\\`" not in text)
+    for i, part in enumerate(parts):
+        if not (plain and i % 2 == 1):
+            parts[i] = part.replace("<", "&lt;").replace(">", "&gt;")
+    return "`".join(parts).strip()
+
+
+def code(text):
+    """Text shown as a code span, as it is, it can never leave the span."""
+    if text is None:
+        return ""
+    text = str(text).replace("\r", " ").replace("\n", " ").replace("`", "'").strip()
+    return "`%s`" % text if text else ""
 
 
 def location(finding):
-    where = escape(finding.get("file"))
+    where = code(finding.get("file"))
     if not where:
         return ""
     line = finding.get("line") or 0
-    return "`%s:%d`" % (where, line) if line else "`%s`" % where
+    return "%s:%d`" % (where[:-1], line) if line else where
 
 
 def render(report):
@@ -92,10 +111,10 @@ def block(finding, seen=None):
     message = escape(finding["message"])
     head = "**%s — %s**" % (where, message) if where else "**%s**" % message
 
-    lines = ["%s &nbsp;`%s`" % (head, escape(finding["code"])), ""]
+    lines = ["%s &nbsp;%s" % (head, code(finding["code"])), ""]
 
     for label, value in finding.get("detail") or []:
-        lines.append("- `%s` — %s" % (escape(label), escape(value)))
+        lines.append("- %s — %s" % (code(label), escape(value)))
     if finding.get("detail"):
         lines.append("")
 
