@@ -4,12 +4,12 @@
     "en": "HTML Editor for formatting content. Dependency-free WYSIWYG alternative for the users who don't want to work with Markdown code.",
     "ru": "HTML-редактор для форматирования контента. Альтернатива WYSIWYG-редакторe без зависимостей для пользователей, которые не хотят работать с кодом Markdown."
   },
-  "author": "SunEditor",
-  "website": "https://suneditor.com",
+  "author": "Bludit",
+  "website": "https://github.com/bludit-extensions/plugin-suneditor",
   "license": "MIT",
   "compatible": "4.0",
-  "version": "3.2.6",
-  "download": "https://github.com/bludit-extensions/plugin-suneditor/releases/download/v3.2.6/suneditor.zip",
+  "version": "3.2.6-1",
+  "download": "https://github.com/bludit-extensions/plugin-suneditor/releases/download/v3.2.6-1/suneditor.zip",
   "type": "editor",
   "tags": [
     "editor",
