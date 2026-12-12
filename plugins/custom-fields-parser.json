@@ -1,0 +1,21 @@
+{
+  "name": "Custom fields parser",
+  "description": {
+    "en": "Define code for the custom fields and parse the content of the pages.",
+    "da": "Definer kode for de brugerdefinerede felter, og fortolk indholdet af siderne.",
+    "fa_IR": "برای کادرهای سفارشی کد تعریف کرده و محتوای صفحات را تحلیل کنید.",
+    "fr_FR": "Définissez le code des champs personnalisés et analysez le contenu des pages.",
+    "ru": "Ищет код пользовательских полей и отпределяет содержимое страниц в соответствии с найденным кодом."
+  },
+  "author": "Bludit",
+  "website": "https://github.com/bludit-extensions/plugin-custom-fields-parser",
+  "license": "MIT",
+  "compatible": "4.0",
+  "version": "4.0.0",
+  "download": "https://github.com/bludit-extensions/plugin-custom-fields-parser/releases/download/v4.0.0/custom-fields-parser.zip",
+  "type": "",
+  "tags": [
+    "custom-fields",
+    "content"
+  ]
+}
