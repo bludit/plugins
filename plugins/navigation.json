@@ -1,0 +1,29 @@
+{
+  "name": "Navigation",
+  "description": {
+    "en": "Navigation menu with parent and child pages for the sidebar.",
+    "da": "Navigationsmenu med overordnede og underordnede sider til sidepanelet.",
+    "de_CH": "Menü für die Anzeige von veröffentlichten und statischen Inhalten.",
+    "de_DE": "Menü für die Anzeige von veröffentlichten und statischen Inhalten.",
+    "es": "Cree tu propio menú de navegación",
+    "fa_IR": "منوی ناوبری به همراه والد و صفحات پایین تر برای نوار کناری.",
+    "fr_FR": "Créez votre propre menu de navigation avec les dernières pages ou pages statiques.",
+    "it_IT": "Crea il tuo menu di navigazione con le ultime pagine o con le pagine statiche.",
+    "ja_JP": "サイドバーに親ページと子ページを表示するナビゲーションメニューです。",
+    "nl_NL": "Toont een navigatiemenu met twee niveau's in de zijbalk.",
+    "ru": "Меню навигации с родительскими и дочерними страницами/записями для боковой панели сайта.",
+    "tr_TR": "Kenar çubuğu için üst ve alt sayfaları içeren gezinme menüsü."
+  },
+  "author": "Bludit",
+  "website": "https://github.com/bludit-extensions/plugin-navigation",
+  "license": "MIT",
+  "compatible": "4.0",
+  "version": "4.0.0",
+  "download": "https://github.com/bludit-extensions/plugin-navigation/releases/download/v4.0.0/navigation.zip",
+  "type": "",
+  "tags": [
+    "navigation",
+    "menu",
+    "sidebar"
+  ]
+}
