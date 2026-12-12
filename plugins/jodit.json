@@ -1,7 +1,7 @@
 {
   "name": "Jodit",
   "description": {
-    "en": "HTML editor for formatting content, a lightweight WYSIWYG alternative to Markdown.",
+    "en": "HTML Editor for formatting content. Lightweight WYSIWYG alternative for the users who don't want to work with Markdown code.",
     "es": "Editor HTML para dar formato al contenido, una alternativa ligera a Markdown."
   },
   "author": "Bludit",
