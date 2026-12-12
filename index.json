@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-12T16:36:04Z",
+  "generated": "2026-12-12T16:36:59Z",
   "plugins": [
     {
       "id": "disqus",
@@ -43,6 +43,26 @@
       ],
       "sha256": "484eeb09d57a3d52fad39f2db6649175809b8a397f81749573186afabc20706f",
       "size": 266959
+    },
+    {
+      "id": "quill",
+      "name": "Quill",
+      "description": {
+        "en": "HTML Editor for formatting content. Clean, API-driven WYSIWYG alternative for the users who don't want to work with Markdown code."
+      },
+      "author": "Bludit",
+      "website": "https://github.com/bludit-extensions/plugin-quill",
+      "license": "BSD-3-Clause",
+      "compatible": "4.0",
+      "version": "2.0.3",
+      "download": "https://github.com/bludit-extensions/plugin-quill/releases/download/v2.0.3/quill.zip",
+      "type": "editor",
+      "tags": [
+        "editor",
+        "wysiwyg"
+      ],
+      "sha256": "21e969c2858d7de735cad57beb82145758cbcad0faf2918e179b13cd3af87770",
+      "size": 66125
     },
     {
       "id": "remote-content",
