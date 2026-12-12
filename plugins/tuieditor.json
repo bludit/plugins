@@ -4,12 +4,12 @@
     "en": "Markdown editor with a live WYSIWYG preview. Content is saved as Markdown, so keep the site's Markdown parser enabled.",
     "ru": "Markdown-редактор с возможностью просмотра содержимого в реальном времени в формате WYSIWYG. Содержимое сохраняется как Markdown, поэтому не отключайте анализатор Markdown на сайте."
   },
-  "author": "NHN TOAST UI",
-  "website": "https://ui.toast.com/tui-editor/",
+  "author": "Bludit",
+  "website": "https://github.com/bludit-extensions/plugin-tuieditor",
   "license": "MIT",
   "compatible": "4.0",
-  "version": "2.5.4",
-  "download": "https://github.com/bludit-extensions/plugin-tuieditor/releases/download/v2.5.4/tuieditor.zip",
+  "version": "2.5.4-1",
+  "download": "https://github.com/bludit-extensions/plugin-tuieditor/releases/download/v2.5.4-1/tuieditor.zip",
   "type": "editor",
   "tags": [
     "editor",
