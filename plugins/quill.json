@@ -1,0 +1,17 @@
+{
+  "name": "Quill",
+  "description": {
+    "en": "HTML Editor for formatting content. Clean, API-driven WYSIWYG alternative for the users who don't want to work with Markdown code."
+  },
+  "author": "Quill",
+  "website": "https://quilljs.com",
+  "license": "BSD-3-Clause",
+  "compatible": "4.0",
+  "version": "4.0.0",
+  "download": "https://github.com/bludit-extensions/plugin-quill/releases/download/v4.0.0/quill.zip",
+  "type": "editor",
+  "tags": [
+    "editor",
+    "wysiwyg"
+  ]
+}
