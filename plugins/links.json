@@ -1,0 +1,28 @@
+{
+  "name": "Links",
+  "description": {
+    "en": "Shows a link list in the sidebar, you can modify these links in settings.",
+    "da": "Viser en link liste i sidepanelet. Du kan redigere disse links i indstillinger.",
+    "de_CH": "Zeigt eine Link-Liste in der Seitenleiste (bei Themes mit einer Seitenleiste). Die Links können in den Einstellungen bearbeitet werden.",
+    "de_DE": "Zeigt eine Link-Liste in der Seitenleiste (bei Themes mit einer Seitenleiste). Die Links können in den Einstellungen bearbeitet werden.",
+    "es": "Muestra una lista de enlaces en la barra lateral, puede modificar estos enlaces en la configuración del complemento.",
+    "fa_IR": "نمایش یک لیست از لینک در نوار کناری، شما می توانید این لینک ها را در تنظیمات ویرایش کنید.",
+    "fr_FR": "Affiche une liste de liens dans la barre latérale, vous pouvez modifier ces liens dans les paramètres.",
+    "it_IT": "Visualizza un elenco di link nella barra laterale, puoi modificare questi link nelle impostazioni.",
+    "ja_JP": "サイドバーにリンクを表示します。これらのリンクは設定から変更できます。",
+    "nl_NL": "Toont een aan te passen lijst met links in de zijbalk.",
+    "ru": "Показывает список ссылок в боковой панели сайта (если текущая тема поддерживает боковые панели). Вы можете изменить список ссылок в настройках.",
+    "tr_TR": "Bağlantıları kenar çubuğunda gösterir, ayarlardan bu bağlantıları düzenleyebilirsiniz."
+  },
+  "author": "Bludit",
+  "website": "https://github.com/bludit-extensions/plugin-links",
+  "license": "MIT",
+  "compatible": "4.0",
+  "version": "4.0.0",
+  "download": "https://github.com/bludit-extensions/plugin-links/releases/download/v4.0.0/links.zip",
+  "type": "",
+  "tags": [
+    "sidebar",
+    "links"
+  ]
+}
