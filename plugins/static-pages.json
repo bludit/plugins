@@ -1,0 +1,27 @@
+{
+  "name": "Static Pages",
+  "description": {
+    "en": "Navigation menu with static pages.",
+    "da": "Navigationsmenu med statiske sider.",
+    "de_CH": "Menü der statischen Seiten.",
+    "de_DE": "Menü der statischen Seiten.",
+    "es": "Cree su propio menú de navegación con páginas estáticas.",
+    "fa_IR": "منوی ناوبری به همراه صفحات استاتیک.",
+    "fr_FR": "Créez votre propre menu de navigation avec les dernières pages ou pages statiques.",
+    "it_IT": "Crea il tuo menu du navigazione con le pagine statiche.",
+    "nl_NL": "Toont navigatiemenu met statische pagina's.",
+    "ru": "Добавляет меню навигации со статическими страницами.",
+    "tr_TR": "Sabit sayfalarla gezinti menüsü."
+  },
+  "author": "Bludit",
+  "website": "https://github.com/bludit-extensions/plugin-static-pages",
+  "license": "MIT",
+  "compatible": "4.0",
+  "version": "4.0.0",
+  "download": "https://github.com/bludit-extensions/plugin-static-pages/releases/download/v4.0.0/static-pages.zip",
+  "type": "",
+  "tags": [
+    "navigation",
+    "menu"
+  ]
+}
