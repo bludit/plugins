@@ -1,15 +1,15 @@
 {
   "name": "Jodit",
   "description": {
-    "en": "HTML editor for formatting content, a lightweight WYSIWYG alternative to Markdown.",
+    "en": "HTML Editor for formatting content. Lightweight WYSIWYG alternative for the users who don't want to work with Markdown code.",
     "es": "Editor HTML para dar formato al contenido, una alternativa ligera a Markdown."
   },
-  "author": "Jodit",
-  "website": "https://xdsoft.net/jodit/",
+  "author": "Bludit",
+  "website": "https://github.com/bludit-extensions/plugin-jodit",
   "license": "MIT",
   "compatible": "4.0",
-  "version": "4.13.10",
-  "download": "https://github.com/bludit-extensions/plugin-jodit/releases/download/v4.13.10/jodit.zip",
+  "version": "4.13.10-1",
+  "download": "https://github.com/bludit-extensions/plugin-jodit/releases/download/v4.13.10-1/jodit.zip",
   "type": "editor",
   "tags": [
     "editor",
